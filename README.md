@@ -1,6 +1,6 @@
 # Hola, soy César Eduardo Bedoya Motta 👋
 
-**Desarrollador Backend Junior** en Bogotá, Colombia. Estudio Ingeniería de Software (7.º semestre) en UNINPAHU y soy tecnólogo en Desarrollo de Software (formación culminada, grado en trámite) y me gusta construir sistemas que resuelven problemas reales y automatizar procesos manuales.
+**Desarrollador Backend Junior** en Bogotá, Colombia. Estudio Ingeniería de Software (7.º semestre) en UNINPAHU y soy tecnólogo en Desarrollo de Software (formación culminada, grado previsto en marzo de 2027) y me gusta construir sistemas que resuelven problemas reales y automatizar procesos manuales.
 
 📫 [LinkedIn](https://linkedin.com/in/cesar-eduardo-bedoya-motta-7542631b8) · bedoyamotta@gmail.com
 
